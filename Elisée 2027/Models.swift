@@ -110,7 +110,8 @@ let allCandidates: [CandidateInfo] = [
     candidate("melenchon_jeanluc",   "Jean-Luc Mélenchon",    "LFI",                   "Gauche",          "#C8285C",
               secondary: "#7C3AED",
               photo: "\(WC)/Jean-Luc_MELENCHON_2016_2_(cropped).jpg"),
-    candidate("bouamrane_karim",     "Karim Bouamrane",       "PS",                    "Gauche",          "#FF6D00"),
+    candidate("bouamrane_karim",     "Karim Bouamrane",       "PS",                    "Gauche",          "#FF6D00",
+              photo: "\(WC)/Karim_Bouamrane_en_2026_(cropped).jpg"), // CC BY 4.0 — Oumma
     candidate("batho_delphine",      "Delphine Batho",        "Génération écologie",   "Gauche",          "#4F9D69",
               photo: "\(WC)/Delphine_Batho_p1370391.jpg"),
     candidate("glucksmann_raphael",  "Raphaël Glucksmann",    "Place publique",        "Gauche",          "#F4A300",
